@@ -102,7 +102,7 @@ Three ideas structure everything else.
 
 ## Your first fifteen minutes
 
-1. **Capture** without thinking: press `c` (or the "Capture" button in the top bar), type `Appeler le plombier demain 14h #maison !2` and confirm. See [Inbox and Capture](Inbox-and-Capture).
+1. **Capture** without thinking: press `c` (or the "Capture" button in the top bar), type `Call the plumber tomorrow 2pm #home !2` and confirm. See [Inbox and Capture](Inbox-and-Capture).
 2. **Open Today**: the task appears there on the given day, with its time on the calendar on the right.
 3. **Look at Plan**: the left column lists what has no day yet; drag a card onto a day.
 4. **Try the palette**: `Ctrl+K` (or `Cmd+K` on Mac) finds a page, a task, a project, or runs a command.

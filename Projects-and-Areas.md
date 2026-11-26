@@ -69,7 +69,7 @@ A Gantt chart of the project's tasks.
 - **Scheduling**: drag a bar to move both of its dates, an end to change just one, a diamond to move the due date. Times of day are kept; a hatched bar moves by whole weeks or months. Dragging a task from the tray onto a day gives it that day as both start and due date. Clicking a bar opens the task.
 - **Dependencies**: hover over the chart and a dot appears at the end of each bar; drag it onto another task so the first one **blocks** the second. Click an arrow and then "Remove the link". Linking or moving a task **pushes later** the tasks it blocks when they no longer follow it (by day, week, or month depending on precision), never earlier; a message names the tasks that moved ("Following tasks moved later: ..."). A link that would create a loop is refused.
 - **Highlight the path**: marks the chain of blocking tasks that sets the finish date and shows the spare days of tasks off the path.
-- **Colour**: status (default), priority, or tag. **Scale**: Days, Weeks, Months. A line marks today, dotted lines mark the project's start and due date, and open overdue tasks are orange. The timeline follows the page's filter and search.
+- **Color**: status (default), priority, or tag. **Scale**: Days, Weeks, Months. A line marks today, dotted lines mark the project's start and due date, and open overdue tasks are orange. The timeline follows the page's filter and search.
 - A summary row at the top runs from the first start to the last end, with a diamond on the target date of the project's goal.
 
 An area's **Timeline** tab shows the same chart for the whole area (see also the Roadmap over a quarter).
@@ -176,11 +176,11 @@ The weekly review ([Review, Insights, and Focus](Review-Insights-and-Focus)) off
 
 ## Areas (life domains)
 
-An **area** sorts your projects into the big parts of your life (Work, Personal, Health...). It has an optional name, description, and colour.
+An **area** sorts your projects into the big parts of your life (Work, Personal, Health...). It has an optional name, description, and color.
 
 **Suggest 5 areas.** Never automatic. On an empty Areas page, a **Suggest 5 areas** button; above the list, when some are missing, a discreet link of the same name. It creates areas in your language: Business & Money, Tech & Systems, Personal, Family & Social, Logistics. A name that already exists (case ignored) is skipped. These are ordinary areas that you can rename, reorder, or delete. On Android, the action is the same and requires being online.
 
-**An area's page** (`/area/...`): a header card (number of projects, tasks, active goals, with the area's colour as background), a goals side (each active goal with its projects, a **Maintenance** block for maintenance projects, an **Unlinked** block, inactive goals folded, a warning above 5 active goals), and a side with tasks filed directly in the area. The **Timeline** tab shows the area's timeline. Completed or abandoned projects fold into **Finished (N)**.
+**An area's page** (`/area/...`): a header card (number of projects, tasks, active goals, with the area's color as background), a goals side (each active goal with its projects, a **Maintenance** block for maintenance projects, an **Unlinked** block, inactive goals folded, a warning above 5 active goals), and a side with tasks filed directly in the area. The **Timeline** tab shows the area's timeline. Completed or abandoned projects fold into **Finished (N)**.
 
 **Deleting an area** deletes neither projects nor tasks: the projects become "no area" (the **No area** filter on the Projects page finds them again).
 

@@ -71,7 +71,7 @@ Each active goal shows one task: among the open top-level tasks linked to the go
 
 ## A goal's page
 
-`/goal/<id>-<title>`. A banner (title, why, status, horizon, target date, linked area, task and project counts, pencil and trash can), then two columns: the linked **projects** (name, status, coloured border) and the tasks **linked directly** (active first, **Completed (n)** folded).
+`/goal/<id>-<title>`. A banner (title, why, status, horizon, target date, linked area, task and project counts, pencil and trash can), then two columns: the linked **projects** (name, status, colored border) and the tasks **linked directly** (active first, **Completed (n)** folded).
 
 A target date makes the goal appear as a diamond on the **Roadmap** when the date falls in the displayed quarter (active and achieved goals only).
 

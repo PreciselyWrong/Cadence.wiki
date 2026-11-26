@@ -10,7 +10,7 @@ A task is Cadence's basic unit: something to do, which only needs a name and to 
 - **Where to create.** The "+ Add task" field at the top of Today, of the Tasks list, of a project page and of a tag page; quick capture (the `c` key, see [Inbox and Capture](Inbox-and-Capture)); the inbox; Telegram; the API and agents.
 - **The "Add task" field reads your sentence.** A date ("tomorrow", "Friday", "12/3"), a priority (`!1` to `!3`), a project or tags (`#`) and a duration are removed from the name and set on the task. A project named in the sentence wins over the one of the list; on a tag page, the tag stays. The task also inherits from its list: the project of a project, the tag of a tag, the displayed day for Today.
 - Enter creates the task and clears the field; Esc clears the field; an empty name does nothing. If creation fails, your text comes back and an error is shown.
-- A task's title is edited with the same reading: typing "Appeler Paul demain 15h #perso" in the panel's title applies the date and the tag.
+- A task's title is edited with the same reading: typing "Call Paul tomorrow 3pm #personal" in the panel's title applies the date and the tag.
 
 ## Task rows
 
@@ -185,7 +185,7 @@ The "Recurrence" chip offers Daily, Weekly (one or more days, for example Monday
 | From the due date (default) | The next one stays the Monday after |
 | After completion | The next one falls 7 days after the Wednesday |
 
-A task with a time keeps its **local time** across clock changes: 9 am stays 9 am. Quick capture understands "tous les lundis à 9h", "chaque mardi à 18h30" and the equivalent forms in English.
+A task with a time keeps its **local time** across clock changes: 9 am stays 9 am. Quick capture understands "every monday at 9am", "every tuesday at 6:30pm" and the same forms in French.
 
 ### Edit a series: "this task or the series?"
 
