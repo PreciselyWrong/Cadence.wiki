@@ -68,8 +68,9 @@ Calculation rules: a day counts as *successful* if it is "ideal", "minimum", or 
 ### The phone's statistics (Android)
 
 Android takes the analysis further, without inventing anything:
+- **Where to find them**: in **Bilan** (Review), or from any habit's sheet with **Voir les statistiques** (See statistics), including alcohol and other abstinence habits.
 - **Bilan** (Review): the number of tasks completed this week, due tasks, and **habit consistency** (30-day average).
-- **Ce que disent vos saisies** (What your entries say): **Meilleur jour** (Best day) ("`<day>` on average, versus `<average>` across all days"), **Meilleur créneau** (Best time slot) (morning, noon, afternoon, evening, night), and **Ce mois, comparé au précédent** (This month, compared to the previous one) (quantity, consistency, days at minimum, days at ideal, over elapsed days, pauses excluded). The messages are cautious: "Moins de 12 saisies pour dégager un jour dominant" (Fewer than 12 entries to single out a dominant day), "Aucun jour de la semaine ne se détache nettement" (No day of the week stands out clearly), "Moins de deux mois d'historique pour comparer" (Less than two months of history to compare).
+- **Ce que disent vos saisies** (What your entries say): **Meilleur jour** (Best day) ("`<value>` on average, versus `<average>` across all days"; for a yes/no habit, "Fait `<n>` % de ces jours" (Done on `<n>` % of these days) versus the share across all days), **Meilleur créneau** (Best time slot) (morning, noon, afternoon, evening, night), and **Ce mois, comparé au précédent** (This month, compared to the previous one) (quantity, consistency, days at minimum, days at ideal, over elapsed days, pauses excluded). The messages are cautious: "Moins de 12 saisies pour dégager un jour dominant" (Fewer than 12 entries to single out a dominant day), "Aucun jour de la semaine ne se détache nettement" (No day of the week stands out clearly), "Moins de deux mois d'historique pour comparer" (Less than two months of history to compare).
 - **Fiabilité** (Reliability): "Assez de données pour s'y fier" (Enough data to rely on it), "Encore peu de données" (Still little data), or "Trop tôt pour juger" (Too early to judge), with the number of evaluated periods.
 - **Comparison with the previous period** ("N points better", "Same rate", "Change of rhythm: comparison suspended") only if the rhythm is uniform and the samples are sufficient.
 - A free activity has its own 30-day figures (entries, active days, quantity noted, average per active day), even during a pause.
@@ -110,7 +111,11 @@ Each habit can have several reminders (a time, days of the week, and the **Only 
 
 - **Timer**: a duration habit can offer a stopwatch. It keeps the completed segments and the resume time; a pause freezes the counter, and a phone restart recovers the exact value.
 - **Learned questions**: for a habit with regular entries, the app can ask the next day "did you do it?" on the day of the week when you usually log (threshold of 50% of the last 12 weeks, at least 4 observed weeks). A "No" writes no entry; a retroactive "Yes" triggers no reminder and never replaces an entry already made.
-- **Health Connect**: an optional local source for duration habits: Cadence reads sessions from the last 30 days according to a rule (activity types and source app) and imports them **only once each**. No health data is exported.
+- **Health Connect**: an optional local source. In **Settings › Health Connect › Associer les activités** (Link activities), a rule (activity types and source app) links sessions from the last 30 days to:
+  - a **duration habit**: each session adds its duration, **only once each**;
+  - a **yes/no habit**: a matching session checks the habit for that day, unless it is already checked;
+  - a **tag** (**Tâches par étiquette**, Tasks by tag): an open task with that tag, due on the day of a matching session, is checked as if by hand, once per day. A task you reopen stays open.
+  No health data is exported: only the resulting habit entries and checked tasks sync.
 
 ## Offline and devices
 
